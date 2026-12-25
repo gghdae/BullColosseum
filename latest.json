@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "notes": "v1.0.3 动作与脚感大优化：彻底修复全部16种怪与Boss走路不循环导致的滑步漂移，新增速度同步步频+沙尘脚步；全面重制6大Boss蓄力下蹲/昂首/前扑/落地缓冲动态演出，告别僵硬！",
-  "pck_url": "https://github.com/gghdae/BullColosseum/releases/download/v1.0.3/patch_v1.0.3.pck",
+  "version": "1.0.4",
+  "notes": "v1.0.4 深度数值平衡：防御改为双曲线护甲(封顶58%/铁壁T3 64%，告别7-8波无敌)、羁绊改为按不同遗物种类计数(20波后真正割草)、经验曲线平滑至Lv.16-17、攻击改为加算告别爆炸、商店红装按波次解锁！",
+  "pck_url": "https://github.com/gghdae/BullColosseum/releases/download/v1.0.4/patch_v1.0.4.pck",
   "full_url": "https://github.com/gghdae/BullColosseum/releases/tag/v1.0.1"
 }
