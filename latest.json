@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "notes": "罗马角斗牛 v1.0.1 首发试玩版：20波硬核肉鸽、6大双阶段法环Boss、39件土豆兄弟羁绊遗物、纯GPU粒子特效与防贴脸秒杀保护！",
-  "pck_url": "https://github.com/gghdae/BullColosseum/releases/download/v1.0.1/patch_v1.0.1.pck",
-  "full_url": "https://github.com/gghdae/BullColosseum/releases/latest"
+  "version": "1.0.2",
+  "notes": "v1.0.2 稳定性热更新：新增低/中/高画质与核显防崩自动识别（关闭易闪退SSIL/体积雾）、按波次加载降65%显存、修复DoT飘字爆炸卡死与异步空指针崩溃！",
+  "pck_url": "https://github.com/gghdae/BullColosseum/releases/download/v1.0.2/patch_v1.0.2.pck",
+  "full_url": "https://github.com/gghdae/BullColosseum/releases/tag/v1.0.1"
 }
