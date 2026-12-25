@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "notes": "v1.0.2 稳定性热更新：新增低/中/高画质与核显防崩自动识别（关闭易闪退SSIL/体积雾）、按波次加载降65%显存、修复DoT飘字爆炸卡死与异步空指针崩溃！",
-  "pck_url": "https://github.com/gghdae/BullColosseum/releases/download/v1.0.2/patch_v1.0.2.pck",
+  "version": "1.0.3",
+  "notes": "v1.0.3 动作与脚感大优化：彻底修复全部16种怪与Boss走路不循环导致的滑步漂移，新增速度同步步频+沙尘脚步；全面重制6大Boss蓄力下蹲/昂首/前扑/落地缓冲动态演出，告别僵硬！",
+  "pck_url": "https://github.com/gghdae/BullColosseum/releases/download/v1.0.3/patch_v1.0.3.pck",
   "full_url": "https://github.com/gghdae/BullColosseum/releases/tag/v1.0.1"
 }
